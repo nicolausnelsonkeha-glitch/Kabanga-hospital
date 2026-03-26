@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kabanga Referral Hospital</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Kabanga Referral Hospital</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#departments">Departments</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Welcome to Kabanga Referral Hospital</h1>
+    <p>Providing Quality Healthcare for Western Tanzania</p>
+    <button>Book Appointment</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        Kabanga Referral Hospital is a leading healthcare facility dedicated to providing 
+        specialized medical services, research, and training to improve community health.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>Deliver quality, affordable, and specialized healthcare services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>A healthier society with access to advanced medical care.</p>
+        </div>
+
+        <div class="card">
+            <h3>Core Values</h3>
+            <p>Integrity, Compassion, Excellence, Innovation.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section light">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+        <div class="card">Outpatient Services</div>
+        <div class="card">Emergency Care</div>
+        <div class="card">Surgery</div>
+        <div class="card">Maternal & Child Health</div>
+        <div class="card">Laboratory Services</div>
+        <div class="card">Pharmacy</div>
+    </div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section id="departments" class="section">
+    <h2>Departments</h2>
+
+    <div class="cards">
+        <div class="card">Internal Medicine</div>
+        <div class="card">Pediatrics</div>
+        <div class="card">Orthopedics</div>
+        <div class="card">Radiology</div>
+        <div class="card">Oncology</div>
+        <div class="card">Cardiology</div>
+    </div>
+</section>
+
+<!-- NEWS -->
+<section class="section light">
+    <h2>Latest News</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>New ICU Unit Opened</h3>
+            <p>Improving critical care services for patients.</p>
+        </div>
+
+        <div class="card">
+            <h3>Free Health Camp</h3>
+            <p>Serving the community with free medical services.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+
+    <p>Email: info@kabangahospital.go.tz</p>
+    <p>Phone: +255 000 000 000</p>
+    <p>Location: Kigoma, Tanzania</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Kabanga Referral Hospital. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
